@@ -1,86 +1,84 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Leon+Punnoose;AI+%2F+ML+Engineer;teaching+machines+to+see%2C+think+and+move;B.Tech+CSE+%28AI%29+%C2%B7+Kerala%2C+India" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:7C3AED,100:F472B6&height=200&section=header&text=Hi%20there%2C%20I'm%20Leon%20%E2%9C%A8&fontSize=42&fontColor=ffffff&fontAlignY=32&animation=twinkling&desc=AI%20%2F%20ML%20Engineer&descAlignY=52&descSize=18&descColor=dbeafe" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Montserrat&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=600&lines=teaching+machines+to+see%2C+think+and+move;computer+vision+%C2%B7+robotics+%C2%B7+LLM+systems;B.Tech+CSE+%28AI%29+%C2%B7+Kerala%2C+India)](https://git.io/typing-svg)
+
+![Open to AI/ML Roles](https://img.shields.io/badge/Open_to_AI%2FML_Roles-22C55E?style=for-the-badge)
 
 </div>
 
-```bash
-leon@core:~$ ./boot
-[ 0.003s ] mounting neural core ...................... OK
-[ 0.412s ] vision ............ YOLOv8 · 1D-CNN ....... OK
-[ 0.892s ] language ....... NLP · RAG · LLM systems .. OK
-[ 1.104s ] robotics ....... ROS 2 · SLAM · Nav2 ...... OK
-[ 1.331s ] all modules loaded — core ONLINE ▮
-```
+### 🔭 About Me
 
-I design, build and **ship production AI systems** — computer vision on real robots, deep learning on real sensor data, and LLM-powered products end to end. If a problem can be learned, I'll train a model for it.
+- 🔭 Currently building an **autonomous campus-guide robot** — ROS 2, SLAM, and YOLOv8 crowd-aware navigation
+- 🤖 I ship **production AI** — computer vision on real robots, deep learning on real sensor data, and full-stack LLM apps
+- 🎓 Final-year **B.Tech CSE (AI)** @ MBCCET, KTU · ex AI/ML intern @ Codomax Digital Solutions
+- 💬 Ask me about **RAG pipelines, YOLOv8, ROS 2, or taking ML models to production**
+- 🌏 Based in **Kerala, India**
 
-**Final-year B.Tech CSE (AI)** @ MBCCET, KTU · previously AI/ML intern @ Codomax Digital Solutions.
-
-## `$ neofetch --stack`
-
-```yaml
-leon@core
-──────────────────────────────────────────────────
-ROLE        AI / ML Engineer
-KERNEL      Python · C++ · TypeScript
-ML CORE     PyTorch · TensorFlow · Scikit-learn
-VISION      YOLOv8 · 1D-CNN · feature engineering
-LANGUAGE    NLP · RAG · FAISS · Pinecone · Chroma · Groq
-ROBOTICS    ROS 2 · Nav2 · AMCL · SLAM · Raspberry Pi 5
-SHIP        Next.js · Node.js · PostgreSQL · Prisma · Docker
-UPTIME      class of 2027 · Pathanamthitta, Kerala, India
-```
-
-## `$ missions --active`
-
-```bash
-▸ pathfinder ──── [ACTIVE]    autonomous indoor campus-guide robot
-                              ROS 2 · Nav2 · AMCL/SLAM · YOLOv8 crowd-aware routing · RPi 5
-
-▸ redline ──────── [DEPLOYED] LLM security-testing SaaS
-                              6 attack modules · 40+ payloads · auto-generated hardening
-                              Next.js 16 · TypeScript · 3-tier Stripe · Groq + Gemini
-
-▸ sensor-cnn ──── [84% ACC]   real-time carcinogenic oil detection
-                              1D-CNN + Scikit-learn on live optoelectronic sensor streams
-```
-
-▸ other deployments: [Posture-Patrol](https://github.com/Leontp05/Posture-Patrol) · [MedExplain](https://github.com/Leontp05/MedExplain) · [Stack_Underflow](https://github.com/Leontp05/Stack_Underflow) · [Assay](https://github.com/Leontp05/Assay)
-
-## `$ telemetry --github`
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Leontp05&show_icons=true&hide_border=true&count_private=true&bg_color=0A0E1A&title_color=00E5FF&icon_color=00E5FF&text_color=E2E8F0" alt="Leon's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leontp05&layout=compact&hide_border=true&bg_color=0A0E1A&title_color=00E5FF&text_color=E2E8F0&langs_count=8" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Leontp05&hide_border=true&background=0A0E1A&ring=00E5FF&fire=00E5FF&currStreakNum=00E5FF&currStreakLabel=E2E8F0&sideNums=E2E8F0&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub streak" width="72%" />
-</div>
-
-<div align="center">
-  <img src="https://github-activity-graph.vercel.app/graph?username=Leontp05&bg_color=0A0E1A&color=E2E8F0&line=00E5FF&point=00E5FF&area=true&area_color=082F49&hide_border=true" alt="Contribution graph" width="96%" />
-</div>
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,react,nextjs,nodejs,postgres,docker,git,github,linux&theme=dark" alt="Tech stack" />
-  </a>
-</div>
-
-## `$ ping --open`
+### 🛠️ Tech Stack
 
 <div align="center">
 
-<a href="https://linkedin.com/in/leon-punnoose"><img src="https://img.shields.io/badge/LinkedIn-00E5FF?style=for-the-badge&logo=linkedin&logoColor=0A0E1A" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:leontp2810@gmail.com"><img src="https://img.shields.io/badge/Email-0A0E1A?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="Email" /></a>&nbsp;
-<img src="https://komarev.com/ghpvc/?username=Leontp05&style=for-the-badge&color=00E5FF&abbreviated=true" alt="Profile views" />
+**Languages & Web**
+
+[![Skills](https://skillicons.dev/icons?i=py,cpp,ts,js,react,nextjs,nodejs&pericons=14)](https://skillicons.dev)
+
+[![Skills](https://skillicons.dev/icons?i=postgres,docker,git,github,linux,vscode,vercel&pericons=14)](https://skillicons.dev)
+
+<br/>
+<br/>
+
+**AI / ML & Platform**
+
+<br/>
+<br/>
+
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F89939?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
+[![YOLOv8](https://img.shields.io/badge/YOLOv8-00B4D8?style=flat-square&logoColor=white)](https://docs.ultralytics.com)
+[![OpenAI](https://img.shields.io/badge/OpenAI-e1e4e8?style=flat-square&logo=openai&logoColor=050505)](https://openai.com)
+[![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)](https://ai.google.dev)
+[![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white)](https://ros.org)
 
 </div>
 
-```bash
-leon@core:~$ echo "open to AI/ML engineer roles & collabs — ping anytime"
-leon@core:~$ shutdown --idle
-[ neural core idling — ping to wake ▮ ]
-```
+### 🚀 Projects
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| 🔴 **[Redline](https://github.com/Leontp05/redline)** | LLM red-teaming SaaS — 6 attack modules, 40+ payloads, auto-generated hardening prompts | `Next.js` `TypeScript` `Stripe` `Groq` |
+| 🤖 **Campus Guide Robot** | Autonomous indoor robot with YOLOv8 crowd-aware path planning | `ROS 2` `Nav2` `SLAM` `RPi 5` |
+| 🧪 **Oil Detection** | Real-time carcinogenic compound detection from live sensor data — 84% accuracy | `1D-CNN` `Scikit-learn` `Arduino` |
+
+🔗 More experiments: [Posture-Patrol](https://github.com/Leontp05/Posture-Patrol) · [MedExplain](https://github.com/Leontp05/MedExplain) · [Stack_Underflow](https://github.com/Leontp05/Stack_Underflow) · [Assay](https://github.com/Leontp05/Assay)
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Leontp05&show_icons=true&hide_border=true&count_private=true&theme=radical" alt="Leon's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leontp05&layout=compact&hide_border=true&theme=radical&langs_count=8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Leontp05&hide_border=true&theme=radical" alt="GitHub streak" width="70%" />
+
+<img src="https://github-activity-graph.vercel.app/graph?username=Leontp05&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%" />
+
+</div>
+
+### 📬 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leon-punnoose)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leontp2810@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leontp05)
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:7C3AED,100:F472B6&height=120&section=footer" width="100%" />
+
+</div>
